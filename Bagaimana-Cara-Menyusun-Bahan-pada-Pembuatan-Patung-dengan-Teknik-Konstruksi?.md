@@ -1,8 +1,6 @@
 # Bagaimana Cara Menyusun Bahan pada Pembuatan Patung dengan Teknik Konstruksi
 Membuat patung adalah karya **seni tiga dimensi** yang membutuhkan **kreativitas** dan keterampilan. Kunci suksesnya adalah memahami dan menerapkan **teknik konstruksi** yang tepat. https://bit.ly/3UyTIJ2
 
-![Bagaimana Cara Menyusun Bahan pada Pembuatan Patung dengan Teknik Konstruksi](https://photos.app.goo.gl/4KNA34mF5P932J2SA)
-
 Memahami teknik konstruksi penting dalam membuat patung. Ini mempengaruhi kekuatan, stabilitas, dan keindahan karya. Dengan mengetahui teknik dan cara menyusun bahan, Anda bisa buat patung yang indah dan tahan lama.
 
 ## Pentingnya Memahami Teknik Konstruksi dalam Pembuatan Patung
